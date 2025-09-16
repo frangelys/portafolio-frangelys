@@ -1,5 +1,7 @@
 import type React from 'react';
 
+// --- TIPOS EXISTENTES ---
+
 export interface SoftwareSkill {
   name: string;
   description: string;
@@ -31,4 +33,42 @@ export interface Project {
   videoUrl: string;
   galleryImages: string[];
   thumbnail: string;
+}
+
+// --- 👇 TIPOS ACTUALIZADOS Y AMPLIADOS PARA EL PLAN DE RODAJE ---
+
+export interface PlanItem {
+  sec: string;
+  esc: string;
+  dn: string;
+  ie: string;
+  location: string;
+  description: string;
+  characters: string;
+}
+
+export interface ShootingDay {
+  title: string;
+  date: string;
+  items: PlanItem[];
+}
+
+// Nuevo tipo para tareas de Pre y Post producción
+export interface PhaseTask {
+  title: string;
+  description: string;
+}
+
+// Nuevo tipo para cada fase principal
+export interface ProductionPhase {
+  phaseTitle: string;
+  dateRange: string;
+  tasks?: PhaseTask[]; // Usado para Pre y Post
+  shootingDays?: ShootingDay[]; // Usado para Producción (Rodaje)
+}
+
+// El tipo principal ahora contiene las fases
+export interface ShootingPlan {
+  projectTitle: string;
+  phases: ProductionPhase[];
 }

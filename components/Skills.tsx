@@ -4,8 +4,8 @@ import type { SoftwareSkill, Language } from '../types';
 
 const SoftwareSkillCard: React.FC<{ skill: SoftwareSkill }> = ({ skill }) => (
     <div className="flex items-center space-x-4">
-        <div className="bg-gray-700 p-2 rounded-md">
-            <skill.icon className="w-6 h-6 text-orange-500" />
+        <div className="f-fv p-2 rounded-md">
+            <skill.icon className="w-6 h-6 text-white-500" />
         </div>
         <div>
             <h4 className="font-bold text-white">{skill.name}</h4>

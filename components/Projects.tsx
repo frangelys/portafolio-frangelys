@@ -9,7 +9,7 @@ interface ProjectsProps {
 const ProjectCard: React.FC<{ project: Project; onClick: () => void }> = ({ project, onClick }) => {
   return (
     <div 
-      className="group relative overflow-hidden rounded-lg cursor-pointer card-border hover:border-orange-600 transition-all duration-300"
+      className="group relative overflow-hidden rounded-lg cursor-pointer card-border border-fv transition-all duration-300"
       onClick={onClick}
     >
       <img src={project.thumbnail} alt={project.title} className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" />

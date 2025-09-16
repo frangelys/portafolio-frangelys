@@ -9,8 +9,7 @@ const ContactPill: React.FC<{ href: string; children: React.ReactNode }> = ({ hr
       target="_blank" 
       rel="noopener noreferrer" 
       // 👇 Clases modificadas aquí
-      className="bg-orange-600 text-white font-bold text-sm px-4 py-2 rounded-full hover:bg-orange-700 transition-colors duration-300 inline-flex items-center gap-2"
-    >
+      className="f-fv text-white font-bold text-sm px-4 py-2 rounded-full  transition-colors duration-300 inline-flex items-center gap-2">
         {children}
     </a>
 );
@@ -28,9 +27,9 @@ const About: React.FC = () => {
           />
         </div>
         <div className="md:col-span-2">
-          <h2 className="font-anton text-7xl md:text-8xl text-gray-100 uppercase">
+          <h2 className="font-anton text-7xl md:text-8xl text-gray-100 uppercase" >
             Hola!
-            <span className="text-orange-600">!</span>
+            <span className="t-fv">!</span>
           </h2>
           <p className="mt-4 text-gray-300 leading-relaxed text-justify">
             {ABOUT_ME_TEXT}

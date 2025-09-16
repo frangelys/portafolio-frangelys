@@ -7,11 +7,11 @@ const Header: React.FC = () => {
         <div>
           <p className="text-sm text-gray-400">Actualizado</p>
           <h1 className="font-anton text-6xl md:text-8xl lg:text-9xl text-gray-100 uppercase tracking-wider">
-            Portfolio
+            Portafolio
           </h1>
         </div>
         <div className="text-right">
-          <span className="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">2025</span>
+          <span className="f-fv text-white text-xs font-bold px-3 py-1 rounded-full">2025</span>
         </div>
       </div>
       <div className="flex justify-between items-center mt-4 px-6 md:px-8 border-t border-gray-700 pt-4">

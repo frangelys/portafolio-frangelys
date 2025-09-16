@@ -60,7 +60,7 @@ const Gallery: React.FC = () => {
             onClick={() => handleFilterClick(filter)}
             className={`px-4 py-2 text-sm font-bold rounded-full transition-colors duration-300 ${
               activeFilter === filter 
-              ? 'bg-orange-600 text-white' 
+              ? 'f-fv text-white' 
               : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
             }`}
           >
