@@ -1,4 +1,4 @@
-import type { Project, EducationItem, ExperienceItem, SoftwareSkill, Language, PlanItem, ShootingDay, ShootingPlan } from './types';
+import type { Project, EducationItem, ExperienceItem, SoftwareSkill, Language, PlanItem, ShootingDay, ShootingPlan, LiteraryScript} from './types';
 import { CameraIcon, EditIcon, UsersIcon, GeminiIcon } from './components/IconComponents';
 
 // --- SECCIÓN DE TEXTOS Y DATOS PERSONALES ---
@@ -16,9 +16,9 @@ export const EDUCATION_DATA: EducationItem[] = [
 ];
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
-    { period: '2024', company: 'Cortometraje "6:13"', role: 'Directora' },
-    { period: '2023', company: 'Cortometraje "Film Minuto"', role: 'Asistente de Dirección y de Cámara' },
-    { period: '2023', company: 'Cortometraje "Vinotinto"', role: 'Directora y Actriz' },
+    { period: '2025', company: 'Cortometraje "6:13"', role: 'Directora' },
+    { period: '2024', company: 'Cortometraje "Con quien hable"', role: 'Asistente de Dirección y de Cámara' },
+    { period: '2024', company: 'Cortometraje "Vinotinto"', role: 'Directora y Actriz' },
 ];
 
 export const SOFTWARE_SKILLS: SoftwareSkill[] = [
@@ -82,7 +82,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 3,
-    title: 'Film Minuto',
+    title: 'Con quien Hable',
     role: 'Asistente de Dirección',
     tool: 'Teléfono',
     videoUrl: 'https://www.youtube.com/embed/CsVt8XgwY4I',
@@ -97,6 +97,59 @@ export const PROJECTS: Project[] = [
     ],
     thumbnail: '/thumbnail/Conquienhable/Conquienhable.jpg', 
   },
+];
+
+// --- SECCIÓN DE GUIONES LITERARIOS ---
+
+export const LITERARY_SCRIPTS_DATA: LiteraryScript[] = [
+  {
+    projectTitle: '6:13',
+    scenes: [
+      {
+        setting: 'ESC 1: INT. CASA DE RICHI/HABITACIÓN – DIA (6:13AM)',
+        content: [
+          'RICHI (22) joven alto, cabello castaño, ojos marrones, delgado.',
+          'La alarma suena en toda la habitación, RICHI se despierta sobresaltado y apaga la alarma observando la hora que marcan las 6:13 AM.',
+          'Se sienta a la orilla de la cama y mira un punto fijo en la pared por un largo rato, hasta que un sonido del exterior lo saca de su trance, para luego levantarse e ir al baño.',
+        ]
+      },
+      {
+        setting: 'ESC 2: INT. CASA DE RICHI/BAÑO – DIA',
+        content: [
+          'Entra, mirando su reflejo exhausto en el espejo, toma su cepillo del lavamanos junto a la crema casi vacía y se cepilla, terminando por tomar una ducha y vestirse con la ropa del día.',
+        ]
+      },
+      {
+        setting: 'ESC 3: INT. CASA DE RICHI/COCINA-SALA – DIA',
+        content: [
+          'RICHI va a la cocina y observa el desorden que tiene en ella, suspira y busca entre los trates sucios lo que necesita para preparar su desayuno, toma los huevos de la alacena junto al pan, y comienza a cocinar, coloca la cafetera en el fuego mientras sirve los huevos revueltos y dos rebanadas de pan que unta con mantequilla.',
+          'Se sobresalta cuando escucha el pitido que anuncia que el café está listo, voltea para apagarlo y servirlo, busca el frasco donde tiene la azúcar, pero ésta está vacío, lo vuelve a colocar donde estaba y se sienta para desayunar.',
+          'Cuando termina coloca todo sobre el lavaplatos, busca sus llaves, cierra todas las puertas y ventanas y sale para irse a trabajar.',
+        ]
+      },
+      {
+        setting: 'ESC 4: EXT. CALLE – DIA',
+        content: [
+          'RICHI va por las calles de la ciudad, camino a la plaza donde toca todas las mañanas.',
+          'Llega y se sienta en el banco, revisa la lista de canciones del día y afina las cuerdas de la guitarra.',
+          'Coloca el estuche de esta en el suelo y, después de un rato, con la guitarra lista, empieza su primera canción del día.',
+          'Poco a poco la gente se va acercando, otros lo ignoran, y unos cuantos dejan dinero sobre su estuche.',
+          'Varias canciones después, toma unos minutos para dejar descansar sus manos y tomar un poco de agua, observa la hora (2:43PM) dando un último vistazo a su alrededor, donde personas esperan a que siga con el espectáculo, sonríe hacia ellos mientras toma su guitarra para seguir.',
+        ]
+      },
+      {
+        setting: 'ESC 5: EXT. PLAZA – TARDE',
+        content: [
+          'La tarde llega y RICHI culmina su última canción, con los aplausos de la gente a su alrededor, que se dispersa después de dejar algo de dinero, RICHI levanta la mirada al sentir una presencia, encontrando una mujer.',
+          'MUJER (21). Estatura de 1.65 , cabello lacio y largo, ropa elegante y pulcra.',
+          'De pie frente a RICHI, después que éste termina de tocar, lo mira fijo a los ojos, se acerca despacio, colocando un papel en el estuche, para luego darse la vuelta e irse, dejando a RICHI algo confundido, pero sigue guardando todo, tomando el papel que la mujer había colocado, donde se leía “13 de junio, 6:13”.',
+          'RICHI frunce el ceño, no entendiendo que significaba eso, pero se levanta, caminando hacia la primera tienda que encuentra.',
+        ]
+      },
+      // ... Agrega las demás escenas aquí siguiendo la misma estructura
+    ]
+  },
+  // ... Puedes agregar más guiones de otros proyectos aquí
 ];
 
 // --- SECCIÓN DE PLANES DE RODAJE ---

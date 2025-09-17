@@ -72,3 +72,13 @@ export interface ShootingPlan {
   projectTitle: string;
   phases: ProductionPhase[];
 }
+
+export interface ScriptScene {
+  setting: string;
+  content: string[];
+}
+
+export interface LiteraryScript {
+  projectTitle: string;
+  scenes: ScriptScene[];
+}

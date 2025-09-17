@@ -7,10 +7,11 @@ import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import ShootingPlan from './components/ShootingPlan';
+import LiteraryScript from './components/LiteraryScript';
 import Gallery from './components/Gallery';
 import ProjectModal from './components/ProjectModal';
 // 👇 CORRECCIÓN: Asegúrate de que el nombre aquí coincida con la constante en constants.ts
-import { PROJECTS, SHOOTING_PLANS_DATA } from './constants'; 
+import { PROJECTS, SHOOTING_PLANS_DATA, LITERARY_SCRIPTS_DATA } from './constants'; 
 import type { Project } from './types';
 
 import '/src/index.css';
@@ -45,6 +46,9 @@ const App: React.FC = () => {
           
           {/* 👇 Aquí se renderiza el componente del plan de rodaje */}
           <ShootingPlan data={SHOOTING_PLANS_DATA} />
+
+          {/* 👇 3. AÑADE EL NUEVO COMPONENTE AQUÍ */}
+          <LiteraryScript data={LITERARY_SCRIPTS_DATA} />
 
           <Gallery />
         </main>
